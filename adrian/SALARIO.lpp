@@ -1,0 +1,13 @@
+Proceso CalculoSalarioPorcentajes
+    Definir salarioBase, descuento1, descuento2, salarioFinal Como Real
+    
+    Escribir "Ingrese el salario base:"
+    Leer salarioBase
+    
+    descuento1 <- salarioBase * 0.04
+    descuento2 <- salarioBase * 0.08
+    
+    salarioFinal <- salarioBase - descuento1 - descuento2
+    
+    Escribir "Salario final: ", salarioFinal
+FinProceso

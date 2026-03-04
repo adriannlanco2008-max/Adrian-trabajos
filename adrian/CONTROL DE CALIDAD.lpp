@@ -1,0 +1,12 @@
+Proceso ControlCalidad
+    Definir defectos Como Entero
+    
+    Escribir "Ingrese número de defectos:"
+    Leer defectos
+    
+    Si defectos > 0 Entonces
+        Escribir "Producto RECHAZADO"
+    Sino
+        Escribir "Producto APROBADO"
+    FinSi
+FinProceso

@@ -1,0 +1,18 @@
+Proceso CalculoHorasExtras
+    Definir horasTrabajadas, valorHora, salario, horasExtras Como Real
+    
+    Escribir "Ingrese horas trabajadas:"
+    Leer horasTrabajadas
+    
+    Escribir "Ingrese valor por hora:"
+    Leer valorHora
+    
+    Si horasTrabajadas > 40 Entonces
+        horasExtras <- horasTrabajadas - 40
+        salario <- (40 * valorHora) + (horasExtras * valorHora * 1.5)
+    Sino
+        salario <- horasTrabajadas * valorHora
+    FinSi
+    
+    Escribir "El salario total es: ", salario
+FinProceso

@@ -1,0 +1,25 @@
+Proceso HorasExtras
+    Definir horas, tarifa, salario, horasExtra, valorHoraExtra, totalExtras Como Real
+    
+    Escribir "Ingrese horas trabajadas:"
+    Leer horas
+    Escribir "Ingrese tarifa por hora:"
+    Leer tarifa
+    
+    Si horas > 40 Entonces
+        horasExtra <- horas - 40
+        valorHoraExtra <- tarifa * 1.5
+        totalExtras <- horasExtra * valorHoraExtra
+        salario <- (40 * tarifa) + totalExtras
+    Sino
+        horasExtra <- 0
+        valorHoraExtra <- 0
+        totalExtras <- 0
+        salario <- horas * tarifa
+    FinSi
+    
+    Escribir "Salario total: ", salario
+    Escribir "Horas extras: ", horasExtra
+    Escribir "Valor hora extra: ", valorHoraExtra
+    Escribir "Total horas extras: ", totalExtras
+FinProceso

@@ -1,0 +1,17 @@
+Proceso CalculoSalario
+    Definir sueldo, descuento, neto Como Real
+    
+    Escribir "Ingrese sueldo:"
+    Leer sueldo
+    
+    Si sueldo <= 1000000 Entonces
+        descuento <- sueldo * 0.03
+    Sino
+        descuento <- sueldo * 0.05
+    FinSi
+    
+    neto <- sueldo - descuento
+    
+    Escribir "Descuento: ", descuento
+    Escribir "Neto a pagar: ", neto
+FinProceso

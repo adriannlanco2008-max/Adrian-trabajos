@@ -1,0 +1,19 @@
+Proceso MayorDeTresCaso
+    Definir n1, n2, n3 Como Real
+    
+    Escribir "Ingrese número 1:"
+    Leer n1
+    Escribir "Ingrese número 2:"
+    Leer n2
+    Escribir "Ingrese número 3:"
+    Leer n3
+    
+    Segun Verdadero Hacer
+        n1 > n2 Y n1 > n3:
+            Escribir "El mayor es: ", n1
+        n2 > n1 Y n2 > n3:
+            Escribir "El mayor es: ", n2
+        De Otro Modo:
+            Escribir "El mayor es: ", n3
+    FinSegun
+FinProceso

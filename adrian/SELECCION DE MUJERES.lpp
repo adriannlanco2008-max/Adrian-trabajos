@@ -1,0 +1,17 @@
+Proceso SeleccionMujeres
+    Definir edad, estrato Como Entero
+    Definir sexo Como Cadena
+    
+    Escribir "Ingrese sexo (M/F):"
+    Leer sexo
+    Escribir "Ingrese edad:"
+    Leer edad
+    Escribir "Ingrese estrato:"
+    Leer estrato
+    
+    Si sexo = "F" Y edad >= 18 Y edad <= 25 Y (estrato = 1 O estrato = 2) Entonces
+        Escribir "APTA para recibir apoyo económico"
+    Sino
+        Escribir "NO apta para recibir apoyo"
+    FinSi
+FinProceso

@@ -1,0 +1,17 @@
+Proceso ControlCalidadCaso
+    Definir serie Como Entero
+    
+    Escribir "Ingrese número de serie:"
+    Leer serie
+    
+    Segun Verdadero Hacer
+        (serie >= 1468 Y serie <= 1568):
+            Escribir "Producto DEFECTUOSO"
+        (serie >= 7000 Y serie <= 7999):
+            Escribir "Producto DEFECTUOSO"
+        (serie >= 8883 Y serie <= 9001):
+            Escribir "Producto DEFECTUOSO"
+        De Otro Modo:
+            Escribir "Producto en buen estado"
+    FinSegun
+FinProceso

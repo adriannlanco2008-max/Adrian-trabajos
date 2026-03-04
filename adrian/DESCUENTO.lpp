@@ -1,0 +1,16 @@
+Proceso DescuentoCompra
+    Definir total, descuento, totalPagar Como Real
+    
+    Escribir "Ingrese total de la compra:"
+    Leer total
+    
+    Si total > 1000 Entonces
+        descuento <- total * 0.10
+    Sino
+        descuento <- 0
+    FinSi
+    
+    totalPagar <- total - descuento
+    
+    Escribir "Total a pagar: ", totalPagar
+FinProceso

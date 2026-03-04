@@ -1,0 +1,17 @@
+Proceso DescuentoCompraCaso
+    Definir total, descuento, totalPagar Como Real
+    
+    Escribir "Ingrese total de la compra:"
+    Leer total
+    
+    Segun Verdadero Hacer
+        total > 1000:
+            descuento <- total * 0.10
+        De Otro Modo:
+            descuento <- 0
+    FinSegun
+    
+    totalPagar <- total - descuento
+    
+    Escribir "Total a pagar: ", totalPagar
+FinProceso

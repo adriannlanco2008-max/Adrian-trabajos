@@ -1,0 +1,35 @@
+Proceso MayorYMenor
+    Definir n1, n2, n3, mayor, menor Como Real
+    
+    Escribir "Ingrese número 1:"
+    Leer n1
+    Escribir "Ingrese número 2:"
+    Leer n2
+    Escribir "Ingrese número 3:"
+    Leer n3
+    
+    // Mayor
+    Si n1 > n2 Y n1 > n3 Entonces
+        mayor <- n1
+    Sino
+        Si n2 > n1 Y n2 > n3 Entonces
+            mayor <- n2
+        Sino
+            mayor <- n3
+        FinSi
+    FinSi
+    
+    // Menor
+    Si n1 < n2 Y n1 < n3 Entonces
+        menor <- n1
+    Sino
+        Si n2 < n1 Y n2 < n3 Entonces
+            menor <- n2
+        Sino
+            menor <- n3
+        FinSi
+    FinSi
+    
+    Escribir "Mayor: ", mayor
+    Escribir "Menor: ", menor
+FinProceso

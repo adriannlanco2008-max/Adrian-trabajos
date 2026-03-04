@@ -1,0 +1,19 @@
+Proceso FacturacionVehiculosCaso
+    Definir km, total Como Real
+    
+    Escribir "Ingrese cantidad de kilómetros:"
+    Leer km
+    
+    Segun Verdadero Hacer
+        km <= 300:
+            total <- 100000
+            
+        km > 300 Y km <= 1000:
+            total <- 100000 + ((km - 300) * 1000)
+            
+        km > 1000:
+            total <- 100000 + (700 * 1000) + ((km - 1000) * 500)
+    FinSegun
+    
+    Escribir "Total a pagar: ", total
+FinProceso
